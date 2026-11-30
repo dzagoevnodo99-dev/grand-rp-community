@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dzagoevnodo99-dev.github.io/grand-rp-community/sitemap.xml
